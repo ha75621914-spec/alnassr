@@ -1,0 +1,10 @@
+C:\Users\lenovo\OneDrive\مهارات رقمية\pages
+C:\Users\lenovo\OneDrive\مهارات رقمية\images
+C:\Users\lenovo\OneDrive\مهارات رقمية\alnassr.html
+C:\Users\lenovo\OneDrive\مهارات رقمية\images\alnassr.jpg
+C:\Users\lenovo\OneDrive\مهارات رقمية\images\cr7.jpg
+C:\Users\lenovo\OneDrive\مهارات رقمية\images\fans.jpg
+C:\Users\lenovo\OneDrive\مهارات رقمية\images\nfc.jpg
+C:\Users\lenovo\OneDrive\مهارات رقمية\images\nsr.png
+C:\Users\lenovo\OneDrive\مهارات رقمية\images\clup.jpg
+C:\Users\lenovo\OneDrive\مهارات رقمية\images\fan.jpg
